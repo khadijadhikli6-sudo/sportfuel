@@ -42,5 +42,5 @@ Python, Streamlit, NetworkX, Pydantic, Pandas, Plotly, SQLite, pytest.
 
 ## Team
 
-Khadija Dhikli
-Safae Elouarit
+- Khadija Dhikli
+- Safae Elouarit
